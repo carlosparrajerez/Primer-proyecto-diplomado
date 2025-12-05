@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Bank</title>
+</head>
+<body>
+    <div id="root">
+        <header>
+            <img src="https://static.vecteezy.com/system/resources/previews/020/194/761/non_2x/bank-icon-for-your-website-design-logo-app-ui-free-vector.jpg" class="logo">
+        </header>
+        <nav class="navbar" alt="barra de navegación principal">
+            <a href="#">Cuentas</a> 
+            <a href="#">Créditos</a>
+            <a href="#">Tarjetas</a>
+            <a href="#">Seguros</a>
+            <a href="#">Inversiones</a>
+        </nav>
+        <section class="principal-section" alt="sección principal de la pagina, permite solicitar una cuenta">
+            <article class="align-items">
+                <div class="msg-section elem-izquier">
+                    <div class="msg-section-msg-1"><p>Disfruta de los beneficios de ser cliente de MyBank</p></div>
+                    <div class="msg-section-msg-2">
+                        <h2>Conoce los planes de cuenta corriente</h2>
+                    </div>
+                    <div class="quiero-mi-cuenta-section">
+                        <a href="#" class="boton-quiero-mi-cuenta" onclick="btnSolicitaCuenta(); return false;" alt="boton para solicitar una cuenta corriente al banco">Quiero mi cuenta!</a>
+                        <div class="texto-nueva-cuenta">
+                            <p id="texto-solicitar-cuenta"></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="img-section elem-derech">
+                    <img src="https://cdn.aglty.io/scotiabank-chile/2025/diamond/requisitos-scotiarewards.png" alt="mujer pensativa" class="img-principal-quienes-somos">
+                </div>
+            </article>
+        </section>
+        <section class="principal-section" alt="sección en la cual se explica que es una cuenta corriente y los requisitos para solicitarla">
+            <article class="align-items">
+                <div class="msg-section2 elem-izquier">
+                    <div class="msg-section2-msg-2">
+                        <h2>¿Qué es una Cuenta Corriente?</h2>
+                    </div>
+                    <div class="msg-section2-msg-1"><p>La cuenta corriente bancaria es un contrato entre una persona natural o jurídica y un banco, mediante el cual el cliente deposita fondos y el banco se obliga a cumplir sus órdenes de pago, ya sea con cargo al saldo disponible o a una línea de crédito previamente pactada.
+Este producto facilita la administración del dinero, permitiendo realizar giros mediante cheques, retiros en cajeros automáticos, pagos con tarjeta de débito, transferencias electrónicas y pagos automáticos de servicios.</p></div>
+                </div>
+                <div class="msg-section2 elem-derech">
+                    <div class="msg-section2-msg-2">
+                        <h2>¿Cuáles son los requisitos para abrir un Plan de Cuenta Corriente?</h2>
+                    </div>
+                    <div class="msg-section2-msg-1" alt="requisitos para solicitar una cuenta corriente">
+                        <ul>
+                            <li>Ser chileno o extranjero con residencia definitiva acreditada.</li>
+                            <li>Cédula de Identidad vigente.</li>
+                            <li>Edad mínima: 25 años.</li>
+                            <li>Domicilio verificable en Chile.</li>
+                            <li>Renta líquida igual o superior a la solicitada por el plan.</li>
+                            <li>Antecedentes de actividad y solvencia.</li>
+                            <li>Declaración de activos y pasivos.</li>
+                        </ul>
+                    </div>
+                </div>
+            </article>
+        </section>
+        <footer alt="pie de página">
+        <small>
+            <p class="light-text align-center">2025 MyBank - Diploma FullStack</p>
+        </small>
+        </footer>
+    </div>
+<link rel="stylesheet" href="assets/css/styles.css">
+<script src="assets/js/script.js"></script> 
+</body>
+</html>

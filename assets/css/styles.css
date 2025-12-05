@@ -1,0 +1,159 @@
+h1 {
+    color:rgb(0, 0, 0);
+}
+
+#root {
+display: flex;
+flex-direction: column;
+font-family: Arial, sans-serif; 
+}
+
+.navbar {
+  background-color: #333; 
+  overflow: hidden; 
+}
+
+.navbar a {
+  float: left; 
+  color: white; 
+  text-align: center; 
+  padding: 20px 36px;
+  text-decoration: none; 
+  font-size: 17px; 
+}
+
+.navbar a:hover {
+  background-color: #ddd; 
+  color: black; 
+}
+
+.logo {
+  width: 60px; 
+  height: 60px; 
+}
+
+.principal-section {
+    overflow: hidden;
+    height: 100%;
+}
+
+.img-principal-quienes-somos { 
+  width: 100%;
+  max-width: 100%;
+  height: 100%;
+  max-height: 100%;
+}
+
+.align-items {
+  display: flex; 
+}
+
+.msg-section {
+    background-color: rgb(39, 0, 26);
+    min-height: 40vh;
+    padding: 10px;
+}
+
+.msg-section-msg-1 {
+    display: flex;
+    font-size: 1.5rem;
+    line-height: 25px;
+    color: #ffffff;
+    padding: 20px;
+    justify-content: center;
+}
+
+.msg-section-msg-2 {
+    display: flex;
+    font-size: 1.5rem;
+    line-height: 45px;
+    color: #ffffff;
+    padding: 20px;
+    justify-content: center;
+}
+
+.texto-nueva-cuenta {
+    display: flex;
+    font-size: 1rem;
+    line-height: 20px;
+    color: #ffffff;
+    justify-content: center;
+    font-weight: bold;
+    padding: 10px;
+    
+}
+
+.msg-section2 {
+    background-color: #d8d6ca;
+    min-height: 40vh;
+    padding: 10px;
+}
+
+.msg-section2-msg-1 {
+    display: flex;
+    font-size: 1rem;
+    line-height: 25px;
+    color: #5a5959;
+    padding: 30px;
+    justify-content: center;
+}
+
+.msg-section2-msg-2 {
+    display: flex;
+    font-size: 1rem;
+    line-height: 45px;
+    color: #585757;
+    padding: 30px;
+    justify-content: center;
+}
+
+.elem-izquier {
+  flex: 1; 
+  width: 50%; 
+}
+
+.elem-derech {
+  flex: 1;
+  width: 50%; 
+}
+
+.quiero-mi-cuenta-section{
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+
+.boton-quiero-mi-cuenta {
+	background-color:#ffffff;
+	border-radius:28px;
+	border:1px solid #1f221f;
+	display:inline-block;
+	cursor:pointer;
+	color:#000000;
+	font-size:18px;
+	padding:16px 31px;
+	text-decoration:none;
+}
+
+.boton-quiero-mi-cuenta:hover {
+	background-color:#000000;
+    color:#ffffff;
+}
+
+.boton-quiero-mi-cuenta:active {
+	position:relative;
+	top:1px;
+}
+
+footer {
+    display: flex;
+    background-color: #333;
+    min-height: auto;
+    justify-content: center;
+    min-height: 10vh;
+}
+
+.light-text {
+    color: #ffffff;
+    font-size: 1rem;
+}
